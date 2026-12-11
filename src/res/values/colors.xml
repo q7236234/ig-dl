@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 启动图标的紫色底色（Instagram 品牌紫），与旧式图标 PNG 的底色一致 -->
+    <color name="ic_launcher_background">#833AB4</color>
+</resources>
